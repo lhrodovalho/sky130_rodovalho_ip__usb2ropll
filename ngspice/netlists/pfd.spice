@@ -1,0 +1,96 @@
+* pfd
+.subckt pfd a b up upb dn dnb vdd vss
+
+.subckt p0 d g s b
+xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+.ends
+
+.subckt n0 d g s b
+xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+.ends
+
+
+*** inv
+.subckt inv a q vdd vss
+xp q a vdd vdd p0
+xn q a vss vss n0
+.ends
+
+*** nor
+.subckt nor a b q vdd vss
+x0a d0a a vdd vdd p0
+x0b q   b d0a vdd p0
+x0c q   a d0d vss n0
+x0d d0d a vss vss n0
+
+x1a d1a b vdd vdd p0
+x1b q   a d1a vdd p0
+x1c q   b d1d vss n0
+x1d d1d b vss vss n0
+.ends
+
+*** nand
+.subckt nand a b q vdd vss
+x0a d0a a vdd vdd p0
+x0b q   a d0a vdd p0
+x0c q   a d0d vss n0
+x0d d0d b vss vss n0
+
+x1a d1a b vdd vdd p0
+x1b q   b d1a vdd p0
+x1c q   b d1d vss n0
+x1d d1d a vss vss n0
+.ends
+
+*** and
+.subckt and a b q vdd vss
+x0 a  b qb vdd vss nand
+x1 qb q    vdd vss inv
+.ends
+
+*** single to differential
+.subckt s2d a q qb vdd vss
+xp0 xb a  vdd vdd p0
+xn0 xb a  vss vss n0
+
+xp1 x  xb vdd vdd p0
+xn1 x  xb vss vss n0
+
+xn2 y  x  vss vdd n0
+xp2 y  x  vdd vss p0
+
+xn3 yb xb vss vdd n0
+xp3 yb xb vdd vss p0
+
+xp4 q  xb vdd vdd p0
+xn4 q  xb vss vss n0
+xp5 q  xb vdd vdd p0
+xn5 q  xb vss vss n0
+
+xp6 qb x  vdd vdd p0
+xn6 qb x  vss vss n0
+xp7 qb x  vdd vdd p0
+xn7 qb x  vss vss n0
+
+xp8 q  qb vdd vdd p0
+xn8 q  qb vss vss n0
+xp9 qb q  vdd vdd p0
+xn9 qb q  vss vss n0
+.ends
+
+*** pfd half
+.subckt pfd_half ck rst q vdd vss
+x0 ck  q  qb vdd vss nor
+x1 qb  p  q  vdd vss nor
+x2 qb  pb p  vdd vss nor
+x3 rst p  pb vdd vss nor
+.ends
+
+xa  a     rst qa vdd vss pfd_half
+xb  b     rst qb vdd vss pfd_half
+xc  qa qb rst    vdd vss and
+xdn qa    dn dnb vdd vss s2d
+xup qb    up upb vdd vss s2d
+
+.ends
+

@@ -1,0 +1,213 @@
+* Charge pump topologies for study
+
+.subckt cpump0 up upb dn dnb ib ref ctl vdd vss
+* most basic cpump
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2b ctl upb xp  vdd p0
+x2c ctl dn  xn  vss n0
+x2d xn  bn  vss vss n1_1
+
+.ends
+
+.subckt cpump1 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2d xn  bn  vss vss n1_1
+
+x2bl vss up  xp  vdd p0
+x2cl vdd dnb xn  vss n0
+x2br ctl upb xp  vdd p0
+x2cr ctl dn  xn  vss n0
+
+.ends
+
+.subckt cpump2 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2d xn  bn  vss vss n1_1
+
+x2bl_0 vss up  xp  vdd p0
+x2bl_1 vss up  xp  vdd p0
+x2bl_2 vss upb vss vdd p0
+
+x2cl_0 vdd dnb xn  vss n0
+x2cl_1 vdd dnb xn  vss n0
+x2cl_2 vdd dn  vdd vss n0
+
+x2br_0 ctl upb xp  vdd p0
+x2br_1 ctl upb xp  vdd p0
+x2br_2 ctl up  ctl vdd p0
+
+x2cr_0 ctl dn  xn  vss n0
+x2cr_1 ctl dn  xn  vss n0
+x2cr_2 ctl dnb ctl vss n0
+
+.ends
+
+.subckt cpump3 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2d xn  bn  vss vss n1_1
+
+x2bl_0 ref_ up  xp  vdd p0
+x2cl_0 ref_ dnb xn  vss n0
+x2br_0 ctl  upb xp  vdd p0
+x2cr_0 ctl  dn  xn  vss n0
+
+*** diff pair as buffer
+x3a x    bp    vdd vdd p1_1
+x3b y    ref   x   vdd p1_1
+x3d y    y     vss vss n1_1
+
+x4a x     bp   vdd vdd p1_1
+x4b ref_  ref_ x   vdd p1_1
+x4d ref_  y    vss vss n1_1
+
+c_ref_ ref_ vss 1p
+.ends
+
+.subckt cpump4 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2d xn  bn  vss vss n1_1
+
+x2bl_0 ref_ up  xp   vdd p0
+x2bl_1 ref_ up  xp   vdd p0
+x2bl_2 ref_ upb ref_ vdd p0
+
+x2cl_0 ref_ dnb xn   vss n0
+x2cl_1 ref_ dnb xn   vss n0
+x2cl_2 ref_ dn  ref_ vss n0
+
+x2br_0 ctl upb xp  vdd p0
+x2br_1 ctl upb xp  vdd p0
+x2br_2 ctl up  ctl vdd p0
+
+x2cr_0 ctl dn  xn  vss n0
+x2cr_1 ctl dn  xn  vss n0
+x2cr_2 ctl dnb ctl vss n0
+
+*** diff pair as buffer
+x3a x    bp    vdd vdd p1_1
+x3b y    ref   x   vdd p1_1
+x3d y    y     vss vss n1_1
+
+x4a x     bp   vdd vdd p1_1
+x4b ref_  ref_ x   vdd p1_1
+x4d ref_  y    vss vss n1_1
+
+c_ref_ ref_ vss 1p
+.ends
+
+.subckt cpump5 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bp 1m
+x0a bp  bp  vdd vdd p1_1
+
+x1a bn  bp  vdd vdd p1_1
+x1d bn  bn  vss vss n1_1
+
+x2a xp  bp  vdd vdd p1_1
+x2d xn  bn  vss vss n1_1
+
+x2bl_0 ref_ up  xp   vdd p0
+x2bl_1 ref_ up  xp   vdd p0
+x2bl_2 ref_ upb ref_ vdd p0
+
+x2cl_0 ref_ dnb xn   vss n0
+x2cl_1 ref_ dnb xn   vss n0
+x2cl_2 ref_ dn  ref_ vss n0
+
+x2br_0 ctl upb xp  vdd p0
+x2br_1 ctl upb xp  vdd p0
+x2br_2 ctl up  ctl vdd p0
+x2br_3 xp  up  xp  vdd p0
+
+x2cr_0 ctl dn  xn  vss n0
+x2cr_1 ctl dn  xn  vss n0
+x2cr_2 ctl dnb ctl vss n0
+x2cr_3 xn  dnb xn  vss n0
+
+*** diff pair as buffer
+x3a x    bp    vdd vdd p1_1
+x3b y    ref   x   vdd p1_1
+x3d y    y     vss vss n1_1
+
+x4a x     bp   vdd vdd p1_1
+x4b ref_  ref_ x   vdd p1_1
+x4d ref_  y    vss vss n1_1
+
+c_ref_ ref_ vss 1p
+.ends
+
+*** inverter
+.subckt inv in out vdd vss
+xp out in vdd vdd p0
+xn out in vss vss n0
+.ends
+
+*** arrays
+.subckt p0 d g s b
+xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+.ends
+
+.subckt p1_1 d g s b
+xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+.ends
+
+.subckt p2_1 d g s b
+xl d g s b p1_1
+xr d g s b p1_1
+.ends
+
+.subckt n0 d g s b
+xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+xr d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+.ends
+
+.subckt n1_1 d g s b
+xd d g x b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+xs x g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+.ends
+
+.subckt n2_1 d g s b
+xl d g s b n1_1
+xr d g s b n1_1
+.ends
+

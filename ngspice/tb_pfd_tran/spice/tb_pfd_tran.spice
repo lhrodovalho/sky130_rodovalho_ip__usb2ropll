@@ -1,0 +1,37 @@
+* inverter testbench
+
+.include "../../models/design.ngspice"
+.lib "../../models/sm141064.ngspice" typical
+*.lib "../../models/sm141064.ngspice" nfet_06v0_t
+
+*.param
++  sw_stat_global = 0
++  sw_stat_mismatch = 0
+.temp 25
+
+.include ../../netlists/pfd.spice
+
+.param pvdd = 3
+vdd vdd 0 {pvdd}
+vss vss 0 0
+
+.param tper = 100n
+.param tt   = {tper/100}
+.param tpw  = {tper/2}
+
+v_a a vss dc 0 pulse(0 {pvdd} 0 {tt} {tt} {tpw} {tper})
+v_b b vss dc 0 pulse(0 {pvdd} 0 {tt} {tt} {tpw} {tper-tper/10})
+
+*.subckt pfd a b up upb dn dnb vdd vss
+xdut a b up upb dn dnb vdd vss pfd
+
+.ic v(vdd)={pvdd}
+*.option gmin=1e-15
+.option method="Gear"
+.param tstop = {20*tper}
+.param tstep = {tt}
+.tran {tstep} {tstop} uic
+.control
+  run
+  plot a b dn dnb up upb
+.endc

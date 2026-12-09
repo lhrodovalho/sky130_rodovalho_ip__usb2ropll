@@ -1,0 +1,117 @@
+* ring oscillator
+.subckt rosc ib op om vdd vss
+
+*** inverters
+.subckt inv1x in out vdd bp xn xp bn vss
+xpa xp  bp vdd vdd p1_1
+xpb out in xp  vdd p1_1
+xnb out in xn  vss n1_1
+xna xn  bn vss vss n1_1
+.ends
+
+.subckt inv2x in out vdd bp xn xp bn vss
+x0 in out vdd bp xn xp bn vss inv1x
+x1 in out vdd bp xn xp bn vss inv1x
+.ends
+
+.subckt inv3x in out vdd bp xn xp bn vss
+x0 in out vdd bp xn xp bn vss inv1x
+x1 in out vdd bp xn xp bn vss inv1x
+x2 in out vdd bp xn xp bn vss inv1x
+.ends
+
+.subckt inv5x in out vdd bp xn xp bn vss
+x0 in out vdd bp xn xp bn vss inv3x
+x1 in out vdd bp xn xp bn vss inv2x
+.ends
+
+.subckt inv7x in out vdd bp xn xp bn vss
+x0 in out vdd bp xn xp bn vss inv5x
+x1 in out vdd bp xn xp bn vss inv2x
+.ends
+
+*** rosc unit cell
+.subckt unit jp jm kp km lp lm vdd bp xn xp bn vss
+xap jp km vdd bp xn xp bn vss inv5x 
+xam jm kp vdd bp xn xp bn vss inv5x 
+xbp kp km vdd bp xn xp bn vss inv3x 
+xbm km kp vdd bp xn xp bn vss inv3x 
+xcp jp lm vdd bp xn xp bn vss inv2x 
+xcm jm lp vdd bp xn xp bn vss inv2x 
+.ends
+
+*** rosc bias
+.subckt bias ib q q0 vdd bp xn xp bn vss
+rib ib bp 1m
+
+x0a bp bp vdd vdd p1_1
+
+x1a x   bp  vdd vdd p1_1
+x1b y   q   x   vdd p1_1
+x1a y   y   vss vss n1_1
+
+x2a x   bp  vdd vdd p1_1
+x2b bn  q0  x   vdd p1_1
+x2a bn  bn  vss vss n1_1
+.ends
+
+.subckt buf ym yp op om q0 vdd vss
+xap ym op vdd vss inv0_3x
+xam yp om vdd vss inv0_3x
+xbp op om vdd vss inv0
+xbn om op vdd vss inv0
+xq q0 q0 vdd vss inv0
+.ends
+
+xbias   ib   q    q0              vdd bp xn xp bn vss bias
+xq      q    q                    vdd bp xn xp bn vss inv2x
+xunit_1 ap_1 am_1 am_0 ap_0 ym yp vdd bp xn xp bn vss unit
+xunit_0 ap_0 am_0 ap_1 am_1 ym yp vdd bp xn xp bn vss unit
+
+xbuf yp ym op om q0 vdd vss buf
+
+.ends
+
+.subckt inv0 in out vdd vss
+xp out in vdd vdd p0
+xn out in vss vss n0
+.ends
+
+.subckt inv0_2x in out vdd vss
+x0 in out vdd vss inv0
+x1 in out vdd vss inv0
+.ends
+
+.subckt inv0_3x in out vdd vss
+x0 in out vdd vss inv0_2x
+x1 in out vdd vss inv0
+.ends
+
+.subckt p0 d g s b
+xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+.ends
+
+.subckt p1_1 d g s b
+xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.3u
+xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.3u
+.ends
+
+.subckt p2_1 d g s b
+xl d g s b p1_1
+xr d g s b p1_1
+.ends
+
+.subckt n0 d g s b
+xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+.ends
+
+.subckt n1_1 d g s b
+xd d g x b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.3u
+xs x g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.3u
+.ends
+
+.subckt n2_1 d g s b
+xl d g s b n1_1
+xr d g s b n1_1
+.ends
+

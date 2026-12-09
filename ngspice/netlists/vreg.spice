@@ -1,0 +1,37 @@
+* ring oscillator
+.subckt vreg ref vreg ib vddh vss
+
+.subckt p1_1hv d g s b
+xl d g s b pfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.6u
+xr d g s b pfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.6u
+.ends
+
+.subckt n1_1hv d g s b
+xd d g x b nfet_06v0 m=1.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
+xs x g s b nfet_06v0 m=1.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
+.ends
+
+.subckt n0hv d g s b
+x0 d g s b nfet_06v0 m=64.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
+.ends
+
+.subckt amp im ip o ib vddh vss
+rib ib bn 1m
+x0c bn bn vss  vss  n1_1hv
+x1a y  y  vddh vddh p1_1hv
+x1b y  ip x    vss  n1_1hv
+x1c x  bn vss  vss  n1_1hv
+x2a o  y  vddh vddh p1_1hv
+x2b o  im x    vss  n1_1hv
+x2c x  bn vss  vss  n1_1hv
+.ends
+
+xamp ref_ ref x ib vddh vss amp
+xn   vddh x   vreg vss n0hv
+ra vreg ref_ 15k
+rb ref_ vss  10k
+*cx    x    vss 1p
+*cvreg vreg vss 5p
+.ends
+
+
