@@ -1,18 +1,18 @@
-* ring oscillator
+* voltage regulator
 .subckt vreg ref vreg ib vddh vss
 
 .subckt p1_1hv d g s b
-xl d g s b pfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.6u
-xr d g s b pfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=5.4u l=0.6u
+xl d g s b sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
+xr d g s b sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
 .ends
 
 .subckt n1_1hv d g s b
-xd d g x b nfet_06v0 m=1.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
-xs x g s b nfet_06v0 m=1.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
+xd d g x b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
+xs x g s b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
 .ends
 
 .subckt n0hv d g s b
-x0 d g s b nfet_06v0 m=64.0 w=5.4e-6 l=600e-9 nf=2.0 as=1.32e-12 ad=780e-15
+xd d g s b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5 m=64
 .ends
 
 .subckt amp im ip o ib vddh vss
@@ -28,10 +28,10 @@ x2c x  bn vss  vss  n1_1hv
 
 xamp ref_ ref x ib vddh vss amp
 xn   vddh x   vreg vss n0hv
-ra vreg ref_ 15k
-rb ref_ vss  10k
-*cx    x    vss 1p
-*cvreg vreg vss 5p
+ra vreg ref_  50k
+rb ref_ vss  100k
+cx    x    vss 0.5p
+cvreg vreg vss 5.0p
 .ends
 
 

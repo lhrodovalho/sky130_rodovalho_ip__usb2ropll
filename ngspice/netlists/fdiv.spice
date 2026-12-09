@@ -1,0 +1,69 @@
+* frequency divider
+.subckt fdiv cki cko sel vdd vss
+
+.subckt tinv a q en enb vdd vss
+xpa xp a   vdd vdd p0
+xpb q  enb xp  vdd p0
+xnb q  en  xn  vss n0
+xna xn a   vss vss n0
+.ends
+
+.subckt inv a q vdd vss
+xp q  a   vdd vdd p0
+xn q  a   vss vss n0
+.ends
+
+.subckt dff d ck q qb vdd vss
+xckb ck  ckb vdd vss inv
+xcki ckb cki vdd vss inv
+
+xa d x  ckb cki vdd vss tinv
+xb y x  cki ckb vdd vss tinv
+xc x y         vdd vss inv
+
+xd x q  cki ckb vdd vss tinv
+xe z q  ckb cki vdd vss tinv
+xf q z          vdd vss inv
+xg q qb         vdd vss inv
+.ends
+
+.subckt div2 a q vdd vss
+x0 q a x q vdd vss dff
+.ends
+
+*** nor
+.subckt nor a b q vdd vss
+x0a d0a a vdd vdd p0
+x0b q   b d0a vdd p0
+x0c q   a d0d vss n0
+x0d d0d a vss vss n0
+
+x1a d1a b vdd vdd p0
+x1b q   a d1a vdd p0
+x1c q   b d1d vss n0
+x1d d1d b vss vss n0
+.ends
+
+.subckt mux a b s q vdd vss
+xsb s  sb vdd vss inv
+xsi sb si vdd vss inv
+
+xa a  qb sb si vdd vss tinv
+xb b  qb si sb vdd vss tinv
+xc qb q        vdd vss inv
+.ends
+
+.subckt div5 a q vdd vss
+x0 x a q qb vdd vss dff
+x1 q a y yb vdd vss dff
+x2 y a z zb vdd vss dff
+x3 y z x    vdd vss nor
+.ends
+
+x0 cki   div2  vdd vss div2
+x1 div2  div10 vdd vss div5
+x2 div10 div20 vdd vss div2
+x3 div20 div40 vdd vss div2
+
+x4 div40 div20 sel cko vdd vss mux
+.ends

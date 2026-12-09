@@ -1,17 +1,12 @@
 * inverter testbench
 
-.include "../../models/design.ngspice"
-.lib "../../models/sm141064.ngspice" typical
-*.lib "../../models/sm141064.ngspice" nfet_06v0_t
-
-*.param
-+  sw_stat_global = 0
-+  sw_stat_mismatch = 0
+* Include SkyWater sky130 device models
+.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
 .temp 25
 
 .include ../../netlists/pfd.spice
 
-.param pvdd = 3
+.param pvdd = 1.8
 vdd vdd 0 {pvdd}
 vss vss 0 0
 

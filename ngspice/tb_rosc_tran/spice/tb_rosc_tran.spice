@@ -1,28 +1,17 @@
 * inverter testbench
 
-.include "../../models/design.ngspice"
-.lib "../../models/sm141064.ngspice" typical
-*.lib "../../models/sm141064.ngspice" nfet_06v0_t
-
-*.param
-+  sw_stat_global = 0
-+  sw_stat_mismatch = 0
+* Include SkyWater sky130 device models
+.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
 .temp 25
 
 .include ../../netlists/rosc.spice
 .include ../../netlists/vreg.spice
+*.include ../../netlists/fdiv.spice
 
-.param pvdd = 3
+.param pvdd = 1.8
 v_vddh vddh 0 5
 vdd vdd 0 {pvdd}
 vss vss 0 0
-
-.subckt n1_1_ d g s b
-xd d g x b nfet_06v0 m=8 ad=2p pd=6u as=2p ps=6u w=5.4u l=0.6u
-xs x g s b nfet_06v0 m=8 ad=2p pd=6u as=2p ps=6u w=5.4u l=0.6u
-.ends
-x0 vdd vdd 0 0 n1_1_
-
 
 *.subckt vreg ref vreg ib vddh vss
 xvreg ref vreg_ ib_vreg vddh vss vreg
@@ -34,17 +23,22 @@ v_ref ref vss 1.2
 *.subckt rosc ib op om vdd vss 
 *xdut ib op om vdd vss rosc
 xdut ib op om vreg vss rosc
-i_ib ib vss 10u
+i_ib ib vss 4u
+r_vreg vdd vreg r=((time > 100n) ? 1T : 1m)
 
-.ic v(vdd)={pvdd}
+*xfdiv op q sel vdd vss fdiv
+*v_sel sel vss dc 0
+
 .ic v(vreg)={pvdd}
-*.ic v(xdut.ap_2)={pvdd}
+.ic v(xvreg.x)={pvdd}
+*.ic v(xdut.ap_0)={pvdd}
 *.option gmin=1e-15
 .option method="Gear"
 .control
-	tran 0.1n 0.12u 0.10u uic
+	tran 0.1n 0.5u 0.4u uic
 	plot xdut.bp xdut.bn xdut.q xdut.q0
-	plot xdut.ap_2 xdut.am_1 xdut.am_0 xdut.yp
+	plot xdut.ap_0 xdut.am_0 xdut.yp
 	plot xdut.ym op
 	plot op om
+	plot ib_vreg ref vreg_ xvreg.x
 .endc

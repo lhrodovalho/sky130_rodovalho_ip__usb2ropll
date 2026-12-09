@@ -2,11 +2,11 @@
 .subckt pfd a b up upb dn dnb vdd vss
 
 .subckt p0 d g s b
-xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+x0 d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=1.0 l=0.15
 .ends
 
 .subckt n0 d g s b
-xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+x0 d g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=1.0 l=0.15
 .ends
 
 
