@@ -1,0 +1,113 @@
+* ring oscillator
+.subckt rosc ib op om vdd vss
+
+*** inverters
+.subckt inv1x in out vdd bp xp vss
+xpa xp  bp vdd vdd p1_1
+xpb out in xp  vdd p0
+xnb out in vss vss n0
+.ends
+
+.subckt inv2x in out vdd bp xp vss
+x0 in out vdd bp xp vss inv1x
+x1 in out vdd bp xp vss inv1x
+.ends
+
+.subckt inv3x in out vdd bp xp vss
+x0 in out vdd bp xp vss inv1x
+x1 in out vdd bp xp vss inv1x
+x2 in out vdd bp xp vss inv1x
+.ends
+
+.subckt inv5x in out vdd bp xp vss
+x0 in out vdd bp xp vss inv3x
+x1 in out vdd bp xp vss inv2x
+.ends
+
+.subckt inv7x in out vdd bp xp vss
+x0 in out vdd bp xp vss inv5x
+x1 in out vdd bp xp vss inv2x
+.ends
+
+*** rosc unit cell
+.subckt unit jp jm kp km lp lm vdd bp xp vss
+xap jp km vdd bp xp vss inv5x 
+xam jm kp vdd bp xp vss inv5x 
+xbp kp km vdd bp xp vss inv3x 
+xbm km kp vdd bp xp vss inv3x 
+xcp jp lm vdd bp xp vss inv2x 
+xcm jm lp vdd bp xp vss inv2x 
+.ends
+
+*** rosc bias
+.subckt bias ib vdd bp vss
+rib ib bp 1m
+
+x0a bp bp vdd vdd p1_1
+
+.ends
+
+.subckt buf ym yp op om vdd vss
+cp yp zp 100f
+cm ym zm 100f
+xap zp zp vdd vss inv0
+xam zm zm vdd vss inv0
+xbp zp zm vdd vss inv0
+xbm zm zp vdd vss inv0
+xcp zm op vdd vss inv0_3x
+xcm zp om vdd vss inv0_3x
+xdp op om vdd vss inv0
+xdm om op vdd vss inv0
+.ends
+
+xbias   ib                       vdd bp    vss bias
+xunit_1 ap_1 am_1 am_0 ap_0 ym yp vdd bp xp vss unit
+xunit_0 ap_0 am_0 ap_1 am_1 ym yp vdd bp xp vss unit
+
+xbuf yp ym op om vdd vss buf
+
+.ends
+
+.subckt inv0 in out vdd vss
+xp out in vdd vdd p0
+xn out in vss vss n0
+.ends
+
+.subckt inv0_2x in out vdd vss
+x0 in out vdd vss inv0
+x1 in out vdd vss inv0
+.ends
+
+.subckt inv0_3x in out vdd vss
+x0 in out vdd vss inv0_2x
+x1 in out vdd vss inv0
+.ends
+
+.subckt p0 d g s b
+x0 d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=1.5 l=0.15
+.ends
+
+.subckt p1_1 d g s b
+xl d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
+xr d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
+.ends
+
+.subckt p2_1 d g s b
+xl d g s b p1_1
+xr d g s b p1_1
+.ends
+
+.subckt n0 d g s b
+x0 d g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=1.0 l=0.15
+.ends
+
+.subckt n1_1 d g s b
+xd d g x b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
+xs x g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
+.ends
+
+.subckt n2_1 d g s b
+xl d g s b n1_1
+xr d g s b n1_1
+.ends
+

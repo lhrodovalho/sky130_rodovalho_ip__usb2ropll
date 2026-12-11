@@ -72,8 +72,8 @@ x0a bp  bp  vdd vdd p1_1
 x1a bn  bp  vdd vdd p1_1
 x1d bn  bn  vss vss n1_1
 
-x2a xp  bp  vdd vdd p1_1
-x2d xn  bn  vss vss n1_1
+x2a xp  bp  vdd vdd p8_1
+x2d xn  bn  vss vss n8_1
 
 x2bl_0 ref_ up  xp  vdd p0
 x2cl_0 ref_ dnb xn  vss n0
@@ -82,11 +82,11 @@ x2cr_0 ctl  dn  xn  vss n0
 
 *** diff pair as buffer
 x3a x    bp    vdd vdd p1_1
-x3b y    ref   x   vdd p1_1
+x3b y    ref   x   vdd p8_1
 x3d y    y     vss vss n1_1
 
 x4a x     bp   vdd vdd p1_1
-x4b ref_  ref_ x   vdd p1_1
+x4b ref_  ref_ x   vdd p8_1
 x4d ref_  y    vss vss n1_1
 
 c_ref_ ref_ vss 1p
@@ -101,8 +101,8 @@ x0a bp  bp  vdd vdd p1_1
 x1a bn  bp  vdd vdd p1_1
 x1d bn  bn  vss vss n1_1
 
-x2a xp  bp  vdd vdd p1_1
-x2d xn  bn  vss vss n1_1
+x2a xp  bp  vdd vdd p8_1
+x2d xn  bn  vss vss n8_1
 
 x2bl_0 ref_ up  xp   vdd p0
 x2bl_1 ref_ up  xp   vdd p0
@@ -181,33 +181,33 @@ xn out in vss vss n0
 .ends
 
 *** arrays
-.subckt p0 d g s b
-xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
-xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
-.ends
+*.subckt p0 d g s b
+*xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+*xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=2.7u l=0.3u
+*.ends
 
-.subckt p1_1 d g s b
-xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
-xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
-.ends
+*.subckt p1_1 d g s b
+*xl d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+*xr d g s b pfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+*.ends
 
-.subckt p2_1 d g s b
-xl d g s b p1_1
-xr d g s b p1_1
-.ends
+*.subckt p2_1 d g s b
+*xl d g s b p1_1
+*xr d g s b p1_1
+*.ends
 
-.subckt n0 d g s b
-xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
-xr d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
-.ends
+*.subckt n0 d g s b
+*xl d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+*xr d g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.3u
+*.ends
 
-.subckt n1_1 d g s b
-xd d g x b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
-xs x g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
-.ends
+*.subckt n1_1 d g s b
+*xd d g x b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+*xs x g s b nfet_03v3 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=1.8u
+*.ends
 
-.subckt n2_1 d g s b
-xl d g s b n1_1
-xr d g s b n1_1
-.ends
+*.subckt n2_1 d g s b
+*xl d g s b n1_1
+*xr d g s b n1_1
+*.ends
 

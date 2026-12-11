@@ -29,16 +29,25 @@ r_vreg vdd vreg r=((time > 100n) ? 1T : 1m)
 *xfdiv op q sel vdd vss fdiv
 *v_sel sel vss dc 0
 
+* Programmable frequency divider (div_factor=5, high_cycles=3)
+Afdiv op out_d div5
+.model div5 d_fdiv(div_factor=5 high_cycles=3 i_count=0 rise_delay=5n fall_delay=5n)
+
+* Bridge digital output back to analog node
+Ad2a [out_d] [out] dac_bridge
+.model dac_bridge dac_bridge(out_low=0 out_high=1.8 out_undef=0)
+
 .ic v(vreg)={pvdd}
 .ic v(xvreg.x)={pvdd}
 *.ic v(xdut.ap_0)={pvdd}
 *.option gmin=1e-15
-.option method="Gear"
+.option method="Gear" klu
 .control
 	tran 0.1n 0.5u 0.4u uic
 	plot xdut.bp xdut.bn xdut.q xdut.q0
 	plot xdut.ap_0 xdut.am_0 xdut.yp
 	plot xdut.ym op
 	plot op om
+	plot op out
 	plot ib_vreg ref vreg_ xvreg.x
 .endc

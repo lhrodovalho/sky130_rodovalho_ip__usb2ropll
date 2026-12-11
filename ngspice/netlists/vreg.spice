@@ -6,16 +6,52 @@ xl d g s b sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.
 xr d g s b sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
 .ends
 
+.subckt p2_1hv d g s b
+xl d g s b p1_1hv
+xr d g s b p1_1hv
+.ends
+
+.subckt p1_2hv d g s b
+xd d g x b p1_1hv
+xs x g s b p1_1hv
+.ends
+
+.subckt p1_4hv d g s b
+xd d g x b p1_2hv
+xs x g s b p1_2hv
+.ends
+
 .subckt n1_1hv d g s b
 xd d g x b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
 xs x g s b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
 .ends
 
+.subckt n2_1hv d g s b
+xl d g s b n1_1hv
+xr d g s b n1_1hv
+.ends
+
+.subckt n1_2hv d g s b
+xd d g x b n1_1hv
+xs x g s b n1_1hv
+.ends
+
+.subckt n2_2hv d g s b
+xl d g s b n1_2hv
+xr d g s b n1_2hv
+.ends
+
+.subckt n1_4hv d g s b
+xd d g x b n1_2hv
+xs x g s b n1_2hv
+.ends
+
+
 .subckt n0hv d g s b
 xd d g s b sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5 m=64
 .ends
 
-.subckt amp im ip o ib vddh vss
+.subckt amp0 im ip o ib vddh vss
 rib ib bn 1m
 x0c bn bn vss  vss  n1_1hv
 x1a y  y  vddh vddh p1_1hv
@@ -26,8 +62,35 @@ x2b o  im x    vss  n1_1hv
 x2c x  bn vss  vss  n1_1hv
 .ends
 
+.subckt amp im ip o ib vddh vss
+rib ib bna 1m
+
+x00c bna bna vss  vss  n2_2hv
+
+x11a bpb bpb vddh vddh p1_4hv
+x11b bpb ip  x0   vss  n2_2hv
+x11c x0  bna vss  vss  n2_2hv
+
+x12a bnb bpb vddh vddh p1_4hv
+x12b bnb bnb x0   vss  n1_4hv
+x12c x0  bna vss  vss  n2_2hv
+
+x21a d21a y   vddh vddh p1_2hv
+x21b y    bpb d21a vddh p2_1hv
+x21c y    bnb d21d vss  n2_1hv
+x21d d21d ip  x    vss  n1_2hv
+x21e x    bna vss  vss  n2_2hv
+
+x22a d22a y   vddh vddh p1_2hv
+x22b o    bpb d22a vddh p2_1hv
+x22c o    bnb d22d vss  n2_1hv
+x22d d22d im  x    vss  n1_2hv
+x22e x    bna vss  vss  n2_2hv
+
+.ends
+
 xamp ref_ ref x ib vddh vss amp
-xn   vddh x   vreg vss n0hv
+xn   vddh x   vreg vreg n0hv
 ra vreg ref_  50k
 rb ref_ vss  100k
 cx    x    vss 0.5p

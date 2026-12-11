@@ -1,0 +1,8 @@
+* Personal ngspice settings
+*set ngbehavior=ltpsa
+set numthreads=4
+set filetype=ascii
+set ngbehavior=hsa
+*set ng_nomodcheck
+*set strict_errorhandling
+
