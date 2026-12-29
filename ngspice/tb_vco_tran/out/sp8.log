@@ -1,0 +1,1243 @@
+Error: PDK: no such variable.
+Error: PDK: no such variable.
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/psp103.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/psp103.osdi couldn't be loaded!
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/psp103_nqs.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/psp103_nqs.osdi couldn't be loaded!
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/r3_cmc.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/r3_cmc.osdi couldn't be loaded!
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/mosvar.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/mosvar.osdi couldn't be loaded!
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/cap_cmomi.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/cap_cmomi.osdi couldn't be loaded!
+Error: PDK: no such variable.
+Error opening osdi lib "/usr/local/share/pdk///libs.tech/ngspice/osdi/cap_cmomf.osdi": No such file or directory!
+Error: Library /usr/local/share/pdk///libs.tech/ngspice/osdi/cap_cmomf.osdi couldn't be loaded!
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+No. of Data Rows : 1
+abs(1.2/i(v_r)) = 1.377096e+05
+i(v_ib) = -8.71399e-06
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 539
+period              =  1.765340e-09 targ=  4.529503e-07 trig=  4.511850e-07
+freq = 5.664631e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 539
+period              =  1.746920e-09 targ=  4.529057e-07 trig=  4.511588e-07
+freq = 5.724361e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 540
+period              =  1.801326e-09 targ=  4.529750e-07 trig=  4.511737e-07
+freq = 5.551466e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 539
+period              =  1.766521e-09 targ=  4.532778e-07 trig=  4.515112e-07
+freq = 5.660844e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 547
+period              =  1.771355e-09 targ=  4.534182e-07 trig=  4.516468e-07
+freq = 5.645396e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 546
+period              =  1.843580e-09 targ=  4.519343e-07 trig=  4.500908e-07
+freq = 5.424229e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 544
+period              =  1.838201e-09 targ=  4.527511e-07 trig=  4.509129e-07
+freq = 5.440101e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 532
+period              =  1.881814e-09 targ=  4.524529e-07 trig=  4.505710e-07
+freq = 5.314021e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 535
+period              =  1.963700e-09 targ=  4.531255e-07 trig=  4.511618e-07
+freq = 5.092428e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 532
+period              =  2.003643e-09 targ=  4.530448e-07 trig=  4.510411e-07
+freq = 4.990909e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 529
+period              =  2.143640e-09 targ=  4.540340e-07 trig=  4.518904e-07
+freq = 4.664962e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 529
+period              =  2.197270e-09 targ=  4.536222e-07 trig=  4.514249e-07
+freq = 4.551102e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 525
+period              =  2.368623e-09 targ=  4.538896e-07 trig=  4.515210e-07
+freq = 4.221862e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 520
+period              =  2.468942e-09 targ=  4.547702e-07 trig=  4.523013e-07
+freq = 4.050318e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 521
+period              =  2.694485e-09 targ=  4.539046e-07 trig=  4.512102e-07
+freq = 3.711284e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 516
+period              =  2.910344e-09 targ=  4.535114e-07 trig=  4.506011e-07
+freq = 3.436020e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 515
+period              =  3.146066e-09 targ=  4.559080e-07 trig=  4.527620e-07
+freq = 3.178573e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 513
+period              =  3.429225e-09 targ=  4.536887e-07 trig=  4.502595e-07
+freq = 2.916111e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xr.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xr.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xr.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xs:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+
+Checking parameters for BSIM 4.5 model xdut.xgm.xgm.xl.xl.xl.xd:nlowvt_model.22
+Warning: Eta0 = -7.43357e-05 is negative.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 512
+period              =  3.642965e-09 targ=  4.540324e-07 trig=  4.503894e-07
+freq = 2.745017e+08
+ngspice-45.2 done

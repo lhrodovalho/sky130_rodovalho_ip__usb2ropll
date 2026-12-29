@@ -1,9 +1,14 @@
-* inverter testbench
+* ring oscillator testbench
 
 * Include SkyWater sky130 device models
 .lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
 .temp 25
+*.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice ss_hh
+*.temp -40
+*.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice ff_ll
+*.temp 125
 
+.include ../../netlists/array.spice
 .include ../../netlists/rosc.spice
 .include ../../netlists/vreg.spice
 *.include ../../netlists/fdiv.spice
@@ -21,10 +26,10 @@ v_vreg_ vreg vreg_ 0
 v_ref ref vss 1.2
 
 *.subckt rosc ib op om vdd vss 
-*xdut ib op om vdd vss rosc
-xdut ib op om vreg vss rosc
-i_ib ib vss 4u
-r_vreg vdd vreg r=((time > 100n) ? 1T : 1m)
+xdut ictl ib op om vreg vss rosc
+i_ictl ictl vss {56*2.5u}
+i_ib   ib   vss 9u
+r_vreg vdd vreg r=((time > 0.1u) ? 1T : 1m)
 
 *xfdiv op q sel vdd vss fdiv
 *v_sel sel vss dc 0
@@ -39,15 +44,21 @@ Ad2a [out_d] [out] dac_bridge
 
 .ic v(vreg)={pvdd}
 .ic v(xvreg.x)={pvdd}
-*.ic v(xdut.ap_0)={pvdd}
+.ic v(xdut.ap_0)={pvdd}
 *.option gmin=1e-15
 .option method="Gear" klu
+
 .control
-	tran 0.1n 0.5u 0.4u uic
-	plot xdut.bp xdut.bn xdut.q xdut.q0
+	tran 0.1n 0.50u 0.45u uic
+	plot xdut.bpa xdut.bpb
 	plot xdut.ap_0 xdut.am_0 xdut.yp
 	plot xdut.ym op
 	plot op om
 	plot op out
 	plot ib_vreg ref vreg_ xvreg.x
+	plot xdut.xbias.bn xdut.xbias.bpc xdut.bpa xdut.bpb xdut.xbias.bp
+
+        meas tran period TRIG v(op) val=0.9 rise=1 TARG v(op) val=0.9 rise=2
+        let freq = 1 / period
+        print freq
 .endc

@@ -1,14 +1,19 @@
 * inverter testbench
 
 * Include SkyWater sky130 device models
-.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
-.temp 25
+*.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
+*.temp 25
+.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice ss_hh
+.temp -40
 
+.include ../../netlists/array.spice
 .include ../../netlists/pfd.spice
 .include ../../netlists/cpump.spice
 .include ../../netlists/rosc.spice
+.include ../../netlists/vco.spice
 .include ../../netlists/vreg.spice
 .include ../../netlists/fdiv.spice
+
 
 .param pvdd = 1.8
 .param per  = {1/12e6}
@@ -21,18 +26,26 @@ vss vss 0 0
 
 v_cki  cki  vss dc 0 pulse(0 {pvdd} {td} {tt} {tt} {per/2} {per})
 
-xpfd ckfb cki up upb dn dnb vdd vss pfd
+xpfd cki ckfb up upb dn dnb vdd vss pfd
 
 *.subckt cpump1 up upb dn dnb ib ref ctl vdd vss
-xcp up upb dn dnb cp_ib lf_x ctl_i vdd vss cpump4
+xcp up upb dn dnb cp_ib lf_x ctl_i vdd vss cpump6
 v_ctl_i ctl_i ctl dc 0
-i_cp_ib cp_ib vss 5u
+i_cp_ib cp_ib vss 20u
 
 xlf lf_x ctl vss lf
 r_ctl  ctl_ ctl  r=((time > 200n) ? 1T : 1m)
 r_lf_x ctl_ lf_x r=((time > 200n) ? 1T : 1m)
-v_ctl_ ctl_ vss 0.800
+v_ctl_ ctl_ vss 1.8
 *v_ctl_ ctl_ vss 0.00
+
+*.subckt vco vctl ib op om vdd vss 
+xvco ctl vco_ib op om vdd vss vco
+
+f_vco_ib vco_ib_ vss    v_r -1
+v_vco_ib vco_ib_ vco_ib dc 0
+v_r r 0 dc 1.2
+xr vss r vss sky130_fd_pr__res_xhigh_po_0p69 l=38
 
 *.subckt vreg ref vreg ib vddh vss
 xvreg ref vreg_ vreg_ib vddh vss vreg
@@ -45,21 +58,14 @@ r_vreg vdd vreg r=((time > 100n) ? 1T : 1m)
 v_vreg_x vreg_x vss 2.6
 r_vreg_x vreg_x xvreg.x r=((time > 100n) ? 1T : 1m)
 
-*.subckt rosc ib op om vdd vss 
-xvco vco_ib op om vreg vss rosc
-v_vco_ib vco_ib_ vco_ib dc 0
-* gm
-i_vco_ib vco_ib_ vss 5u
-xgm vco_ib_ ctl gm_x vss n4_1
-rgm gm_x vss 100k
-
 xfdiv op ckfb sel vdd vss fdiv
 v_sel sel vss dc {0*pvdd}
 *Afdiv op out_d div5
 *Ad2a [out_d] [ckfb] dac_bridge
 
 .subckt lf x ctl vss
-r1 ctl x 100k
+*r1 ctl x 35k
+xr ctl x vss sky130_fd_pr__res_xhigh_po_0p69 l=11
 c1 x vss 25p
 c2 ctl vss 2.5p
 .ends
@@ -72,12 +78,13 @@ c2 ctl vss 2.5p
 
 .ic v(vreg)={pvdd}
 .ic v(xvreg.x)={pvdd}
-.ic v(xvco.ap_0)={pvdd}
+.ic v(xvco.xrosc.ap_0)={pvdd}
 
-.save v(xvco.ap_0) v(xvco.ym)
+.save v(xvco.xrosc.ap_0) v(xvco.xrosc.ym)
 .save v(cki) v(ckfb) v(op)
 .save v(ctl) v(lf_x) v(xcp.ref_)
 .save v(up) v(dn)
+.save v(cp_ib) v(vco_ib)
 .save i(v_ctl_i) i(v_vco_ib)
 .save v(vreg) v(xvreg.x)
 
@@ -89,7 +96,8 @@ c2 ctl vss 2.5p
 	plot ctl lf_x
 	*plot ctl lf_x v(xcp.ref_)
 	plot abs(i(v_vco_ib))
-	*plot v(xvco.ap_0) v(xvco.ym)
+	plot i(v_ctl_i)
+	*plot v(xvco.xrosc.ap_0) v(xvco.xrosc.ym)
 	*plot v(vreg) v(xvreg.x)
 	
 .endc

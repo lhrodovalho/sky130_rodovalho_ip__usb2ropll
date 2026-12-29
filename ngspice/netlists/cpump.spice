@@ -128,6 +128,113 @@ x4b ref_  ref_ x   vdd p1_1
 x4d ref_  y    vss vss n1_1
 .ends
 
+.subckt cpump5 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bpc 1m
+x0a d0a bpa vdd vdd p1_2
+x0b bpa bpb d0a vdd p2_1
+x0c bpb bpc bpa vdd p1_2
+x0d bpc bpc bpb vdd p2_1
+
+x1a d1a bpa vdd vdd p1_2
+x1b bnc bpb d1a vdd p2_1
+x1c bnc bnc bnb vss n2_1
+x1d bnb bnc bna vss n1_2
+x1e bna bnb d1f vss n2_1
+x1f d1f bna vss vss n1_2
+
+x2a d2a bpa vdd vdd p1_2
+x2b xp  bpb d2a vdd p2_1
+x2e xn  bnb d2f vss n2_1
+x2f d2f bna vss vss n1_2
+
+x2bl_0 ref_ up  xp   vdd p0
+x2bl_1 ref_ up  xp   vdd p0
+x2bl_2 ref_ upb ref_ vdd p0
+
+x2cl_0 ref_ dnb xn   vss n0
+x2cl_1 ref_ dnb xn   vss n0
+x2cl_2 ref_ dn  ref_ vss n0
+
+x2br_0 ctl upb xp  vdd p0
+x2br_1 ctl upb xp  vdd p0
+x2br_2 ctl up  ctl vdd p0
+
+x2cr_0 ctl dn  xn  vss n0
+x2cr_1 ctl dn  xn  vss n0
+x2cr_2 ctl dnb ctl vss n0
+
+*** diff pair as buffer
+x3a d3a  y     vdd vdd p1_1
+x3b y    bpb   d3a vdd p1_1
+x3d y    ref   x   vss n2_1
+x3e x    bnb   d3f vss n2_1
+x3f d3f  bna   vss vss n1_2
+
+x4a d4a  y     vdd vdd p1_2
+x4b ref_ bpb   d4a vdd p2_1
+x4d ref_ ref_  x   vss n2_1
+x4e x    bnb   d4f vss n2_1
+x4f d4f  bna   vss vss n1_2
+
+cref_ ref_ vss 5p
+.ends
+
+.subckt cpump6 up upb dn dnb ib ref ctl vdd vss
+* current steering cpump with dummies
+* to remove undesired charge injection
+rib ib bpc 1m
+x0a d0a bpa vdd vdd p1_2
+x0b bpa bpb d0a vdd p2_1
+x0c bpb bpc bpa vdd p1_2
+x0d bpc bpc bpb vdd p2_1
+
+x1a d1a bpa vdd vdd p1_2
+x1b bnc bpb d1a vdd p2_1
+x1c bnc bnc bnb vss n2_1
+x1d bnb bnc bna vss n1_2
+x1e bna bnb d1f vss n2_1
+x1f d1f bna vss vss n1_2
+
+x2a d2a bpfb vdd vdd p1_2
+x2b xp  bpb  d2a vdd p2_1
+x2e xn  bnb  d2f vss n2_1
+x2f d2f bna  vss vss n1_2
+
+x2bl_0 ref_ up  xp   vdd p0
+x2bl_1 ref_ up  xp   vdd p0
+x2bl_2 ref_ upb ref_ vdd p0
+
+x2cl_0 ref_ dnb xn   vss n0
+x2cl_1 ref_ dnb xn   vss n0
+x2cl_2 ref_ dn  ref_ vss n0
+
+x2br_0 ctl upb xp  vdd p0
+x2br_1 ctl upb xp  vdd p0
+x2br_2 ctl up  ctl vdd p0
+
+x2cr_0 ctl dn  xn  vss n0
+x2cr_1 ctl dn  xn  vss n0
+x2cr_2 ctl dnb ctl vss n0
+
+*** diff pair as buffer
+x3a d3a  y     vdd vdd p1_1
+x3b y    bpb   d3a vdd p1_1
+x3d y    ref_  x   vss n2_1
+x3e x    bnb   d3f vss n2_1
+x3f d3f  bna   vss vss n1_2
+
+x4a d4a  bpfb  vdd vdd p1_2
+x4b bpfb bpb   d4a vdd p2_1
+x4d bpfb ref   x   vss n2_1
+x4e x    bnb   d4f vss n2_1
+x4f d4f  bna   vss vss n1_2
+
+cref_ ref_ vss 5p
+.ends
+
+
 *** inverter
 .subckt inv in out vdd vss
 xp out in vdd vdd p0
@@ -140,28 +247,7 @@ xl d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=1.5 l=0.15
 xr d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=1.5 l=0.15
 .ends
 
-.subckt p1_1 d g s b
-xl d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
-xr d g s b sky130_fd_pr__pfet_01v8 ad=1.25 pd=5.5 as=1.25 ps=5.5 w=5.0 l=0.5
-.ends
-
-.subckt p2_1 d g s b
-xl d g s b p1_1
-xr d g s b p1_1
-.ends
-
 .subckt n0 d g s b
 xl d g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=1.0 l=0.15
 xr d g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=1.0 l=0.15
 .ends
-
-.subckt n1_1 d g s b
-xd d g x b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
-xs x g s b sky130_fd_pr__nfet_01v8_lvt ad=1.75 pd=7.5 as=1.75 ps=7.5 w=5.0 l=0.5
-.ends
-
-.subckt n2_1 d g s b
-xl d g s b n1_1
-xr d g s b n1_1
-.ends
-

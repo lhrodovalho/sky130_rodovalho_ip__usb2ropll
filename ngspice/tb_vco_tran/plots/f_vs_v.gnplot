@@ -1,0 +1,18 @@
+set xlabel 'Voltage (V)'
+set ylabel 'Frequency (Hz)'
+set grid
+set key off
+set term png
+set output 'f_vs_v.png'
+set datafile separator ','
+plot \
+'../data/f_vs_v.csv0' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv1' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv2' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv3' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv4' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv5' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv6' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv7' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv8' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\
+'../data/f_vs_v.csv9' using 1:($2*1e-6) skip 1 with lines lt rgb 'blue',\

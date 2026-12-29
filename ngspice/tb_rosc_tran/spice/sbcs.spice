@@ -1,0 +1,89 @@
+* inverter testbench
+
+* Include SkyWater sky130 device models
+.lib $PDK_ROOT/sky130A/libs.tech/combined/sky130.lib.spice tt
+.temp 25
+
+.include ../../netlists/array.spice
+
+.param pvdd = 1.8
+vdd vdd 0 {pvdd}
+vss vss 0 0
+
+*.subckt sbcs bpa bpb io vdd vss
+xsbcs bpa bpb io vdd vss sbcs
+*xsbcs0 io vdd vss sbcs0
+v_io io vss dc 0
+
+.subckt sbcs0 io vdd vss
+x0a bp  bp  vdd vdd p1_2
+x0b bp  bn  x   vss n2_1
+rx  x vss 10k
+
+x1a bn  bp  vdd vdd p1_2
+x1c bn  bn  vss vss n1_2
+
+x3a io  bp  vdd vdd p1_2
+
+cs vdd s 1p
+x4b bp  s   bn  vss n1_2
+x4c s   bn  vss vss n1_2
+.ends
+
+.subckt sbcs1 io vdd vss
+x0a bn0 bp  vdd vdd p1_2
+x0b bn0 bn0 x   vss n2_1
+rx  x vss 100k
+
+x1a bn  bp  vdd vdd p1_2
+x1c bn  bn0 vss vss n2_1
+
+x2a bp  bp  vdd vdd p1_2
+x2c bp  bn  vss vss n1_2
+
+x3a io  bp  vdd vdd p1_2
+
+cs vdd s 1p
+x4b bp  s   bn  vss n1_2
+x4c s   bn  vss vss n1_2
+.ends
+
+.subckt sbcs bpa bpb io vdd vss
+x0a d0a bpa vdd vdd p1_2
+x0b bpa bpb d0a vdd p2_1
+x0c bpb y   bpa vdd p1_2
+x0d bn  y   bpb vdd p2_1
+x0e bn  bn  d0f vss n2_1
+x0f d0f bn  vss vss n1_2
+cy  vdd y 1p
+
+
+x1a d1a bpa vdd vdd p1_2
+x1b y   bpb d1a vdd p2_1
+x1e y   bn  r   vss n2_1
+*rx r vss r=15k
+Xr vss r vss sky130_fd_pr__res_xhigh_po_0p69 l=5
+
+x2a d2a bpa vdd vdd p1_2
+x2b io  bpb d2a vdd p2_1
+
+cs vdd s 1p
+x4b vdd s   bn  vss n1_1
+x4c s   bn  vss vss n1_1
+.ends
+
+Xr 0 vdd 0 sky130_fd_pr__res_xhigh_po_0p35 l=10
+
+.nodeset v(xsbcs0.r) = 1
+.nodeset v(xsbcs0.bn) = 1
+
+.option method="Gear" klu
+.control
+    dc vdd 1.8 0 -10m
+    plot abs(i(v_io))
+    plot xsbcs.bn bpa bpb xsbcs.x vdd
+    tran 1n 1u 10n uic
+    plot abs(i(v_io))
+    plot xsbcs.bn bpa bpb xsbcs.r vdd
+    
+.endc

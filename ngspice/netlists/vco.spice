@@ -1,0 +1,21 @@
+* ring oscillator
+.subckt vco vctl ib op om vdd vss
+
+xrosc      ictl ib op om vdd vss rosc
+xgm   vctl ictl              vss gm
+
+.ends
+
+.subckt gm vctl ictl vss
+xgm ictl vctl r vss n8_1
+.param prl = 6.0
+xr7 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr6 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr5 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr4 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr3 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr2 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr1 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+xr0 vss r vss sky130_fd_pr__res_xhigh_po_0p69 l={prl}
+.ends
+
