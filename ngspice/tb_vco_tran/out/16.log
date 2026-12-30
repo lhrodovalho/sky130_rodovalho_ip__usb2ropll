@@ -1,0 +1,343 @@
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+No. of Data Rows : 1
+abs(1.2/i(v_r)) = 1.377096e+05
+i(v_ib) = -8.71399e-06
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.513892e-09 targ=  4.525470e-07 trig=  4.510331e-07
+freq = 6.605491e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.514202e-09 targ=  4.525603e-07 trig=  4.510460e-07
+freq = 6.604139e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.514248e-09 targ=  4.526953e-07 trig=  4.511810e-07
+freq = 6.603938e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.517049e-09 targ=  4.521685e-07 trig=  4.506515e-07
+freq = 6.591745e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.529197e-09 targ=  4.517229e-07 trig=  4.501937e-07
+freq = 6.539380e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.557715e-09 targ=  4.524189e-07 trig=  4.508612e-07
+freq = 6.419660e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.602692e-09 targ=  4.529258e-07 trig=  4.513231e-07
+freq = 6.239502e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.660997e-09 targ=  4.520350e-07 trig=  4.503740e-07
+freq = 6.020480e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.731673e-09 targ=  4.524346e-07 trig=  4.507029e-07
+freq = 5.774762e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.815324e-09 targ=  4.519365e-07 trig=  4.501212e-07
+freq = 5.508659e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  1.913833e-09 targ=  4.521837e-07 trig=  4.502699e-07
+freq = 5.225116e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  2.030385e-09 targ=  4.531830e-07 trig=  4.511527e-07
+freq = 4.925174e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  2.168772e-09 targ=  4.528296e-07 trig=  4.506609e-07
+freq = 4.610904e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  2.334958e-09 targ=  4.530813e-07 trig=  4.507464e-07
+freq = 4.282732e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  2.536879e-09 targ=  4.539489e-07 trig=  4.514120e-07
+freq = 3.941851e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  2.777625e-09 targ=  4.546082e-07 trig=  4.518306e-07
+freq = 3.600198e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  3.020075e-09 targ=  4.535677e-07 trig=  4.505476e-07
+freq = 3.311176e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  3.215876e-09 targ=  4.536946e-07 trig=  4.504787e-07
+freq = 3.109573e+08
+Reset re-loads circuit * ring oscillator testbench
+
+Circuit: * ring oscillator testbench
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5001
+period              =  3.358824e-09 targ=  4.535600e-07 trig=  4.502012e-07
+freq = 2.977233e+08
+ngspice-45.2 done

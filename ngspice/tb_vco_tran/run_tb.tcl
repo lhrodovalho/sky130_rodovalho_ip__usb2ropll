@@ -9,7 +9,9 @@ puts ">>> spiceList: $spiceList"
 
 foreach spice $spiceList {
   puts ">>> spice: $spice"
-  set num [lindex [split $spice "."] end] 
+  set num [lindex [split $spice "."] end]
+  regsub -all {[[:alpha:]]+} $num {} num ;
+  if {[expr $num < 10]} {continue}
   puts ">>> num: $num"
-  exec ngspice -b -r ./out/${num}.raw -o ./out/${num}.log $spice
+  catch {exec ngspice -b -r ./out/${num}.raw -o ./out/${num}.log $spice}
 }
